@@ -22,7 +22,7 @@
     "directory": "packages/compare-core"
   },
   "dependencies": {
-    "diff": "^9.0.0",
+    "diff": "^10.0.1",
     "pngjs": "^7.0.0"
   }
 }
